@@ -1,0 +1,5 @@
+{
+  "name": "ChefCost - Food Cost Calculator",
+  "description": "A professional tool for chefs and home cooks to calculate dish costs and export recipe pricing to PDF.",
+  "requestFramePermissions": []
+}
